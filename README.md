@@ -19,7 +19,7 @@ The project demonstrates a complete machine learning workflow, including data pr
 * Trained a **Decision Tree Classifier** with appropriate hyperparameters.
 * Evaluated the model using Accuracy, Confusion Matrix, Precision, Recall, and F1-score.
 * Visualized the decision tree and analyzed feature importance.
-* Saved the trained model using `joblib` for future use.
+
 
 ---
 
